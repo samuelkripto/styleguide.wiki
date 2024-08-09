@@ -5,14 +5,17 @@ See how a minor change to your commit message style can make you a better progra
 Format: `<type>([scope]): <subject>`
 
 - `<type>`
-  - `feat` for new features
-  - `fix` for bug fixes
+  - `feat` for a new feature
+  - `fix` for a bug fix
   - `docs` for documentation changes
-  - `style` for formatting, without changing code logic
-  - `refactor` for code refactoring, without adding features or fixing bugs
-  - `perf` for performance optimizations
+  - `style` for code changes/formatting without changing code logic
+  - `refactor` for code changes without adding features or fixing bugs
+  - `perf` for performance optimizations and improvements
   - `test` for adding or correcting tests
-  - `chore` for changes to the build process or auxiliary tools
+  - `build` for changes that affect the build system or external dependencies
+  - `ci` for changes to our CI configuration files or scripts
+  - `chore` for other changes that do not modify source or test files
+  - `revert` for reverting a previous commit
 - `[scope]` is an optional contextual information regarding the scope of the commit
 - `<subject>` is the short summary/description of the change
 
@@ -26,7 +29,7 @@ feat(animation): add hat wobble
 |    |
 |    +-------------> Scope: optional contextual information regarding the scope of the commit.
 |
-+------------------> Type: feat, fix, docs, style, refactor, perf, test, or chore.
++------------------> Type: feat, fix, docs, style, refactor, perf, test, build, ci, chore, or revert.
 ```
 
 More Examples:
