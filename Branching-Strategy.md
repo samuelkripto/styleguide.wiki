@@ -1,5 +1,3 @@
-# Branching Strategy
-
 ## `rebase` vs. `merge`
 
 We prefer a **rebase workflow**. Most work happens directly on the `main` branch. For that reason, we recommend setting the `pull.rebase` setting to `merges`.
