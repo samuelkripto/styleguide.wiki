@@ -10,7 +10,7 @@ git config --global pull.rebase merges
 
 Which side are you able to read and understand more easily?
 
-![1_4fs-40bXf4kKxzkBuHu1AA](https://github.com/user-attachments/assets/e7e31243-7995-4b7a-90e9-e60e567f9bcb)
+![e7e31243-7995-4b7a-90e9-e60e567f9bcb](https://github.com/user-attachments/assets/cdbb7508-a533-4ec7-ba46-822170f9cfb5)
 
 ### Why you should care about readable git history?
 
