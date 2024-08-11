@@ -7,6 +7,7 @@ Table of Contents:
   - [Indentation](#indentation)
   - [Newline at End of File](#newline-at-end-of-file)
   - [Coding Style](#coding-style)
+  - [Image](#image)
   - [enum vs string](#enum-vs-string)
   - [comments](#comments)
 
@@ -51,6 +52,12 @@ Since human makes mistakes, we use tools to enforce coding style consistency. Th
 | File                                                                                           | Documentation                                                                                             |
 |------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
 | .editorconfig                   | [Defining coding styles for the text editor.](https://editorconfig.org)                                   |
+
+## Image
+
+When possible, always use:
+* [WEBP](https://en.wikipedia.org/wiki/WebP) for pixel-based image formats.
+* [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) for vector-based image formats.
 
 ## enum vs string
 
