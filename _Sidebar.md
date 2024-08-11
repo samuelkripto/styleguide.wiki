@@ -7,6 +7,7 @@
   * [[Code Review]]
 * Release Process
   * [[Versioning]]
+  * [[Stability]]
 * [[Principles]]
 * [[Code Convention]]
   * [Indentation](Code-Convention#indentation)
