@@ -47,6 +47,6 @@ Divide your code and logic into smaller reusable units and use that code by call
 
 ### KISS (Keep It Simple Stupid)
 
-KISS is a design principle which states that designs and/or systems should be as simple as possible. Wherever possible, complexity should be avoided in a system — as simplicity guarantees the greatest levels of user acceptance and interaction.
+[KISS](https://en.wikipedia.org/wiki/KISS_principle) is a design principle which states that designs and/or systems should be as simple as possible. Wherever possible, complexity should be avoided in a system — as simplicity guarantees the greatest levels of user acceptance and interaction.
 
 Each method should only solve one small problem (the **S** from **SOLID**), not many use cases. If you have a lot of conditions in the method, break these out into smaller methods. It will not only be easier to read and maintain, but it can help find bugs a lot faster.
