@@ -1,0 +1,62 @@
+# Code Convention
+
+Table of Contents:
+
+- [Code Convention](#code-convention)
+  - [Overview](#overview)
+  - [Indentation](#indentation)
+  - [Newline at End of File](#newline-at-end-of-file)
+  - [Coding Style](#coding-style)
+  - [enum vs string](#enum-vs-string)
+  - [comments](#comments)
+
+## Overview
+
+Coding conventions/guidelines are **a set of guidelines** for a specific programming language that recommend programming style, practices, and methods for each aspect of a program written in that language. These conventions usually cover file organization, indentation, comments, declarations, statements, white space, naming conventions, programming practices, programming principles, programming rules of thumb, architectural best practices, etc. These are guidelines for software structural quality. Software programmers are highly recommended (in most cases, enforced) to follow these guidelines to **help improve the readability** of their source code and **make software maintenance easier**.
+
+> [!WARNING]
+> Offenders and rule breakers will get slapped.
+>
+> ![cat-slap](https://github.com/user-attachments/assets/b3d91c27-f941-4b8f-b39b-53e042950c7f)
+
+ref: [Wikipedia](https://en.wikipedia.org/wiki/Coding_conventions)
+
+## Indentation
+
+We use [spaces](https://hoffa.medium.com/400-000-github-repositories-1-billion-files-14-terabytes-of-code-spaces-or-tabs-7cfe0b5dd7fd#.fswbmzt2l), not [tabs](https://www.youtube.com/watch?v=SsoOG6ZeyUI).
+
+Regarding whitespace, follow the approach below (ordered by priority):
+
+1. For **whitespace insensitive languages** (e.g. Java, Kotlin, C#, C++, XML, HTML), spaces should be set to **2**.
+    1. 2 spaces allow for more to fit in a single line.
+    2. Modern text editors and IDEs (such as [VSCode Bracket Pair Colorization](https://code.visualstudio.com/blogs/2021/09/29/bracket-pair-colorization) feature) have solved this code scope readability issue.
+2. For **whitespace sensitive languages** (e.g. Python), spaces should be set to **4**.
+    1. Readability is the primary concern.
+3. Follow language's guideline/specification on the recommended number of whitespace.
+
+Notable exceptions include:
+
+- [YAML](https://yaml.org/spec/1.2.2/#61-indentation-spaces)'s spec recommends **2** spaces (directive #3), but is a **whitespace sensitive** language (directive #2).
+
+## Newline at End of File
+
+Mostly due to [historical reasons](https://thoughtbot.com/blog/no-newline-at-end-of-file), every text file (including JavaScript source files) should end with a `\n` or "newline" character.
+
+## Coding Style
+
+> to err is human
+
+Since human makes mistakes, we use tools to enforce coding style consistency. The enforced coding rules are in:
+
+| File                                                                                           | Documentation                                                                                             |
+|------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| .editorconfig                   | [Defining coding styles for the text editor.](https://editorconfig.org)                                   |
+
+## enum vs string
+
+- If your set of parameters is limited and known at compile time, use [enum](https://en.wikipedia.org/wiki/Enumerated_type). (e.g. sex, types, etc.)
+- If your set of parameters is open and unknown at compile time, use strings. (e.g. name, address, identifiers)
+
+## comments
+
+- [Comments are not Version Control](https://coding.abel.nu/2012/07/comments-are-not-version-control/)
