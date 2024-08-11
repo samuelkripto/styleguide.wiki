@@ -2,6 +2,7 @@
 
 * Development Process
   * [[Commit Messages]]
+  * [[Branching Strategy]]
   * [[Pull Request]]
   * [[Code Review]]
 * Release Process
