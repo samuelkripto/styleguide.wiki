@@ -1,0 +1,1 @@
+Copyright © PT Samuel Kripto Indonesia. All rights reserved.
