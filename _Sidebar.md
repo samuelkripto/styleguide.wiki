@@ -2,6 +2,7 @@
 
 * Development Process
   * [[Commit Messages]]
+  * [[Pull Request]]
   * [[Code Review]]
 * [[Principles]]
 * [[Code Convention]]
