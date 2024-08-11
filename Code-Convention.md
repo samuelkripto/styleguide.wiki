@@ -49,9 +49,16 @@ Mostly due to [historical reasons](https://thoughtbot.com/blog/no-newline-at-end
 
 Since human makes mistakes, we use tools to enforce coding style consistency. The enforced coding rules are in:
 
-| File                                                                                           | Documentation                                                                                             |
-|------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
-| .editorconfig                   | [Defining coding styles for the text editor.](https://editorconfig.org)                                   |
+| File                                                                                              | Documentation                                                                                                                                 |
+|---------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
+| [.editorconfig](https://github.com/vonix-id/styleguide/blob/main/.editorconfig)                   | [Defining coding styles for the text editor.](https://editorconfig.org/)                                                                      |
+| [.gitattributes](https://github.com/vonix-id/styleguide/blob/main/.gitattributes)                 | [Files and paths attributes used by Git.](https://git-scm.com/docs/gitattributes)                                                             |
+| [.gitignore](https://github.com/vonix-id/styleguide/blob/main/.gitignore)                         | [Specify untracked files to ignore by Git.](https://git-scm.com/docs/gitignore)                                                               |
+| [.prettierrc](https://github.com/vonix-id/styleguide/blob/main/.prettierrc)                       | [Opinionated code formatter.](https://prettier.io/docs/en/configuration.html)                                                                 |
+| [checkstyle.xml](https://github.com/vonix-id/styleguide/blob/main/checkstyle.xml)                 | [Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard.](https://checkstyle.sourceforge.io/) |
+| [detect-config.yml](https://github.com/vonix-id/styleguide/blob/main/detekt-config.yml)           | [A static code analyzer for Kotlin](https://detekt.dev)                                                                                       |
+| [intellij_codestyle.xml](https://github.com/vonix-id/styleguide/blob/main/intellij_codestyle.xml) | [IntelliJ importable code style scheme.](https://www.jetbrains.com/help/idea/configuring-code-style.html)                                     |
+
 
 ## Image
 
