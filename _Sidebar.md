@@ -1,0 +1,11 @@
+## Best Practices
+
+* Development Process
+  * [[Commit Messages]]
+  * [[Code Review]]
+* [[Principles]]
+* [[Code Convention]]
+  * [Indentation](Code-Convention#indentation)
+  * [Newline at End of File](Code-Convention#newline-at-end-of-file)
+  * [Style](Code-Convention#coding-style)
+  * [Comments](Code-Convention#comments)
