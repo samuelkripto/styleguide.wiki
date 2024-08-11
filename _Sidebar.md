@@ -14,5 +14,6 @@
 ## References
 
 * [[Case Style]]
+* [[Diagrams]]
 * [[Emoji]]
 * [[HTTP Status Codes]]
