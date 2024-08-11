@@ -27,11 +27,11 @@ from [Zen of Python](https://peps.python.org/pep-0020/#the-zen-of-python)
 ## SOLID
 
 SOLID acronym stands for:
-* **S**ingle Responsibility Principle (SRP)
-* **O**pen Closed Principle (OCP)
-* **L**iskov Substitution Principle (LSP)
-* **I**nterface Segregation Principle (ISP)
-* **D**ependency Inversion Principle (DIP)
+* [**S**ingle Responsibility Principle (SRP)](https://en.wikipedia.org/wiki/Single-responsibility_principle)
+* [**O**pen Closed Principle (OCP)](https://en.wikipedia.org/wiki/Open%E2%80%93closed_principle)
+* [**L**iskov Substitution Principle (LSP)](https://en.wikipedia.org/wiki/Liskov_substitution_principle)
+* [**I**nterface Segregation Principle (ISP)](https://en.wikipedia.org/wiki/Interface_segregation_principle)
+* [**D**ependency Inversion Principle (DIP)](https://en.wikipedia.org/wiki/Dependency_inversion_principle)
 
 More info: [educative.io](https://www.educative.io/answers/what-are-the-solid-principles-in-java)
 
