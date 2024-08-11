@@ -4,6 +4,8 @@
   * [[Commit Messages]]
   * [[Pull Request]]
   * [[Code Review]]
+* Release Process
+  *[[Versioning]]
 * [[Principles]]
 * [[Code Convention]]
   * [Indentation](Code-Convention#indentation)
