@@ -13,5 +13,6 @@
 
 ## References
 
+* [[Case Style]]
 * [[Emoji]]
 * [[HTTP Status Codes]]
