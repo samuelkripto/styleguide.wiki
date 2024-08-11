@@ -7,6 +7,7 @@ Table of Contents:
   - [Indentation](#indentation)
   - [Newline at End of File](#newline-at-end-of-file)
   - [Coding Style](#coding-style)
+  - [CSS Units](#css-units)
   - [Image](#image)
   - [enum vs string](#enum-vs-string)
   - [comments](#comments)
@@ -59,6 +60,11 @@ Since human makes mistakes, we use tools to enforce coding style consistency. Th
 | [detect-config.yml](https://github.com/vonix-id/styleguide/blob/main/detekt-config.yml)           | [A static code analyzer for Kotlin](https://detekt.dev)                                                                                       |
 | [intellij_codestyle.xml](https://github.com/vonix-id/styleguide/blob/main/intellij_codestyle.xml) | [IntelliJ importable code style scheme.](https://www.jetbrains.com/help/idea/configuring-code-style.html)                                     |
 
+
+## CSS Units
+
+- We strongly prefer the responsive/relative `rem` unit over the fixed `px` units.
+- To make calculating sizing easier, define the default base style so that `1rem` is equal to `10px` (instead of `16px`).
 
 ## Image
 
