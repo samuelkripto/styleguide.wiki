@@ -19,7 +19,7 @@ Coding conventions/guidelines are **a set of guidelines** for a specific program
 > [!WARNING]
 > Offenders and rule breakers will get slapped.
 >
-> ![cat-slap](https://github.com/user-attachments/assets/b3d91c27-f941-4b8f-b39b-53e042950c7f)
+> ![cat-slap](https://github.com/user-attachments/assets/df48a85f-faec-452b-8b04-8ba83960e957)
 
 ref: [Wikipedia](https://en.wikipedia.org/wiki/Coding_conventions)
 
