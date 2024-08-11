@@ -70,3 +70,8 @@ Common emojis that might be useful in docs and code.
 |   ⭕   | [Hollow Red Circle](https://emojipedia.org/hollow-red-circle)                 |
 |   ❌   | [Cross Mark](https://emojipedia.org/cross-mark)                               |
 |   ♻️   | [Recycling Symbol](https://emojipedia.org/recycling-symbol)                   |
+
+## References
+
+- [Emojipedia](https://emojipedia.org/)
+- [W3Schools](https://www.w3schools.com/charsets/ref_utf_basic_latin.asp)
