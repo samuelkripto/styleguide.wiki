@@ -5,7 +5,7 @@
   * [[Pull Request]]
   * [[Code Review]]
 * Release Process
-  *[[Versioning]]
+  * [[Versioning]]
 * [[Principles]]
 * [[Code Convention]]
   * [Indentation](Code-Convention#indentation)
