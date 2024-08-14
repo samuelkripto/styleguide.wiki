@@ -97,10 +97,10 @@ Kotlin provides the `.not()` operator function used for logical negation. For ex
 
 ```kotlin
 val isLoggedIn = false
-val isNotLoggedIn = isLoggedIn.not() // isNotLoggedIn will be true
+val isNotLoggedIn = isLoggedIn.not() // isNotLoggedIn == true
 
 val hasPermission = true
-val doesNotHavePermission = !hasPermission // This is equivalent to hasPermission.not()
+val doesNotHavePermission = !hasPermission // equivalent to hasPermission.not()
 ```
 
 Notes:
