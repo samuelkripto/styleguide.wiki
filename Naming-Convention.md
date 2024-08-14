@@ -11,6 +11,7 @@ Table of Contents:
     - [DateTime](#datetime)
     - [Function Name Prefix for Converting and Casting](#function-name-prefix-for-converting-and-casting)
     - [Interfaces](#interfaces)
+    - [`.not()` Operator Function](#not-operator-function)
   - [REST API Request or Response](#rest-api-request-or-response)
   - [REST API Design](#rest-api-design)
     - [HTTP Methods](#http-methods)
@@ -90,6 +91,28 @@ Use a noun and short noun phrase for the interface, then using a prefix for each
 >
 > If you do so, **we will hunt you down**.
 
+### `.not()` Operator Function
+
+Kotlin provides the `.not()` operator function used for logical negation. For example:
+
+```kotlin
+val isLoggedIn = false
+val isNotLoggedIn = isLoggedIn.not() // isNotLoggedIn will be true
+
+val hasPermission = true
+val doesNotHavePermission = !hasPermission // This is equivalent to hasPermission.not()
+```
+
+Notes:
+
+- The `.not()` operator is equivalent to the logical NOT operator (`!`) in Kotlin.
+- The `.not()` is considered an operator function because it follows the naming convention of having
+  a single dot (`.`) before the function name.
+- **In most cases**, the `!` operator is preferred due to its readability, simplicity, and
+  familiarity.
+- The `.not()` operator might be useful in situations where you want to emphasize the negation
+  operation or when dealing with custom data types that overload the `!` operator for different
+  purposes.
 
 ## REST API Request or Response
 
