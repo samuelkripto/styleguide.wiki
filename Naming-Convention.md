@@ -266,6 +266,6 @@ Plural names are less likely to conflict with reserved keywords. SQL has reserve
 
 ### Flyway
 
-- Migration script file naming convention follows the [default spec](https://flywaydb.org/documentation/concepts/migrations.html#naming).
+- Migration script file naming convention follows the [default spec](https://documentation.red-gate.com/fd/migrations-184127470.html).
 - Schema name should be the same as the microservice name (for easy identification).
 - Version number starts at 0 and increments by 1 (do not append 0s as prefix).
