@@ -72,8 +72,13 @@ For DateTime variables, use the postfix `At`:
 
 ### Function Name Prefix for Converting and Casting
 
-- Use the `to` prefix when converting or creating a new type (e.g. `toString()`, `toInt()`, `toList()`).
-- Use the `as` prefix when casting types (e.g. `List` as `Enumerable` -> `asEnumerable()`, `Cat` as `Animal` -> `asAnimal()`).
+- Use the `to` prefix when converting or creating a new type (e.g.
+  [`toString()`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/to-string.html),
+  [`toInt()`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.text/to-int.html),
+  [`toList()`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/to-list.html)).
+- Use the `as` prefix when casting types (e.g.
+  `List` as `Iterable` -> [`asIterable()`](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.collections/as-iterable.html),
+  `Cat` as `Animal` -> `asAnimal()`).
 
 ### Interfaces
 
