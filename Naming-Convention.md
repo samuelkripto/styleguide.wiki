@@ -50,7 +50,7 @@ Once they are set, changing them may break dependent applications. This is even 
 
 - Generally follows the official [Kotlin](https://kotlinlang.org/docs/coding-conventions.html)
   coding conventions, but with minor revisions (e.g. [two spaces instead of four spaces](https://github.com/vonix-id/styleguide/wiki/Code-Convention#indentation)).
-- Our Kotlin coding convention rules (and revisions) are defined in [`detekt-config.yml`](https://github.com/vonix-id/engine2/blob/main/detekt-config.yml).
+- Our Kotlin coding convention rules (and revisions) are defined in [`detekt-config.yml`](https://github.com/vonix-id/styleguide/blob/main/detekt-config.yml).
 
 ### Boolean
 
