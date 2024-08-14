@@ -5,6 +5,7 @@ Table of Contents:
 - [Code Convention](#code-convention)
   - [Overview](#overview)
   - [Indentation](#indentation)
+  - [Line Length](#line-length)
   - [Newline at End of File](#newline-at-end-of-file)
   - [Coding Style](#coding-style)
   - [CSS Units](#css-units)
@@ -37,6 +38,27 @@ Regarding whitespace, follow the approach below (ordered by priority):
 Notable exceptions include:
 
 - [YAML](https://yaml.org/spec/1.2.2/#61-indentation-spaces)'s spec recommends **2** spaces (directive #3), but is a **whitespace sensitive** language (directive #2).
+
+## Line Length
+
+We use **100 characters** as the standard line length (hard wrap),
+as it provides the best balance of:
+
+- Maximizing code per line.
+- Maximizing readability on laptops and other smaller screens.
+- Reducing code complexity per line.
+- Reducing arbitrary line breaks.
+- Enough space for side-by-side editor/comparison.
+- Enough space for navigation views in IDE.
+
+Considerations:
+
+- 80 characters:
+  - Standard/traditional line length set by [IBM punch cards](https://softwareengineering.stackexchange.com/questions/148677/why-is-80-characters-the-standard-limit-for-code-width).
+  - Proponents of this tradition include [Google](https://google.github.io/styleguide/cppguide.html#Line_Length) and [Python](https://peps.python.org/pep-0008/#maximum-line-length).
+- 120 characters (or more):
+  - Support for modern widescreen monitors.
+  - Prevents comfortable side-by-side view on 14"/16" laptop screens.
 
 ## Newline at End of File
 
