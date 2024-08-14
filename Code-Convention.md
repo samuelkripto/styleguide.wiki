@@ -14,14 +14,12 @@ Table of Contents:
 
 ## Overview
 
-Coding conventions/guidelines are **a set of guidelines** for a specific programming language that recommend programming style, practices, and methods for each aspect of a program written in that language. These conventions usually cover file organization, indentation, comments, declarations, statements, white space, naming conventions, programming practices, programming principles, programming rules of thumb, architectural best practices, etc. These are guidelines for software structural quality. Software programmers are highly recommended (in most cases, enforced) to follow these guidelines to **help improve the readability** of their source code and **make software maintenance easier**.
+Coding conventions/guidelines are [a set of guidelines](https://en.wikipedia.org/wiki/Coding_conventions) for a specific programming language that recommend programming style, practices, and methods for each aspect of a program written in that language. These conventions usually cover file organization, indentation, comments, declarations, statements, white space, naming conventions, programming practices, programming principles, programming rules of thumb, architectural best practices, etc. These are guidelines for software structural quality. Software programmers are highly recommended (in most cases, enforced) to follow these guidelines to **help improve the readability** of their source code and **make software maintenance easier**.
 
 > [!WARNING]
 > Offenders and rule breakers will get slapped.
 >
 > ![cat-slap](https://github.com/user-attachments/assets/df48a85f-faec-452b-8b04-8ba83960e957)
-
-ref: [Wikipedia](https://en.wikipedia.org/wiki/Coding_conventions)
 
 ## Indentation
 
