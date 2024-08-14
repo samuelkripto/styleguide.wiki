@@ -5,9 +5,6 @@
   * [[Branching Strategy]]
   * [[Pull Request]]
   * [[Code Review]]
-* Release Process
-  * [[Versioning]]
-  * [[Stability]]
 * [[Principles]]
 * [[Code Convention]]
   * [#Indentation](Code-Convention#indentation)
@@ -22,6 +19,9 @@
   * [#Custom HTTP Headers](Naming-Convention#custom-http-headers)
   * [#Unit Tests](Naming-Convention#unit-tests)
   * [#Database](Naming-Convention#database)
+* Release Process
+  * [[Versioning]]
+  * [[Stability]]
 
 ## References
 
