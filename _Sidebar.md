@@ -10,10 +10,11 @@
   * [[Stability]]
 * [[Principles]]
 * [[Code Convention]]
-  * [Indentation](Code-Convention#indentation)
-  * [Newline at End of File](Code-Convention#newline-at-end-of-file)
-  * [Style](Code-Convention#coding-style)
-  * [Comments](Code-Convention#comments)
+  * [#Indentation](Code-Convention#indentation)
+  * [#Line Length](Code-Convention#line-length)
+  * [#Newline at End of File](Code-Convention#newline-at-end-of-file)
+  * [#Style](Code-Convention#coding-style)
+  * [#Comments](Code-Convention#comments)
 * [[Naming Convention]]
   * [#Java/Kotlin](Naming-Convention#java-andor-kotlin)
   * [#REST API Request or Response](Naming-Convention#rest-api-request-or-response)
