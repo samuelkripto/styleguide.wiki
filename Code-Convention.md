@@ -51,7 +51,7 @@ as it provides the best balance of:
 - Enough space for side-by-side editor/comparison.
 - Enough space for navigation views in IDE.
 
-Considerations:
+Other Examples:
 
 - 80 characters:
   - Standard/traditional line length set by [IBM punch cards](https://softwareengineering.stackexchange.com/questions/148677/why-is-80-characters-the-standard-limit-for-code-width).
