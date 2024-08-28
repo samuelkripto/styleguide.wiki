@@ -1,8 +1,20 @@
+# Principles
+
+Table of Contents:
+
+- [Principles](#principles)
+  - [Zen](#zen)
+  - [SOLID](#solid)
+  - [Additional Principles](#additional-principles)
+    - [DRY (Don't Repeat Yourself)](#dry-dont-repeat-yourself)
+    - [KISS (Keep It Simple Stupid)](#kiss-keep-it-simple-stupid)
+  - [Twelve-Factor App](#twelve-factor-app)
+
 ## Zen
 
 The following 19 [Python design principles](https://peps.python.org/pep-0020/#the-zen-of-python) are very applicable here:
 
-```
+```text
  1. Beautiful is better than ugly.
  2. Explicit is better than implicit.
  3. Simple is better than complex.
@@ -26,6 +38,7 @@ The following 19 [Python design principles](https://peps.python.org/pep-0020/#th
 ## SOLID
 
 SOLID acronym stands for:
+
 * [**S**ingle Responsibility Principle (SRP)](https://en.wikipedia.org/wiki/Single-responsibility_principle)
 * [**O**pen Closed Principle (OCP)](https://en.wikipedia.org/wiki/Open%E2%80%93closed_principle)
 * [**L**iskov Substitution Principle (LSP)](https://en.wikipedia.org/wiki/Liskov_substitution_principle)
