@@ -52,7 +52,7 @@ Each method should only solve one small problem (the **S** from **SOLID**), not 
 
 ## Twelve-Factor App
 
-The [twelve-factor app](https://12factor.net/) is a methodology for building software-as-a-service apps that minimizes time/cost for new developers, have clean contracts, offers maximum portability, suitable for deployment on modern cloud platforms, enables continuous deployment, and scaling:
+The [twelve-factor app](https://12factor.net/) is a methodology for building and deploying modern, scalable, and maintainable software applications. It provides a solid guideline for building modern applications that can run on numerous environments without breaking or losing performance.
 
 1. [Codebase](https://12factor.net/codebase)
 2. [Dependencies](https://12factor.net/dependencies)
