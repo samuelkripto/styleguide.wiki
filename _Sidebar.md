@@ -6,6 +6,10 @@
   * [[Pull Request]]
   * [[Code Review]]
 * [[Principles]]
+  * [#Zen](Principles#zen)
+  * [#SOLID](Principles#solid)
+  * [#DRY & KISS](Principles#additional-principles)
+  * [#Twelve-Factor App](Principles#twelve-factor-app)
 * [[Code Convention]]
   * [#Indentation](Code-Convention#indentation)
   * [#Line Length](Code-Convention#line-length)
