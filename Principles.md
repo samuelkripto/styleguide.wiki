@@ -1,6 +1,6 @@
 ## Zen
 
-The following 19 Python design principles are very applicable here:
+The following 19 [Python design principles](https://peps.python.org/pep-0020/#the-zen-of-python) are very applicable here:
 
 ```
  1. Beautiful is better than ugly.
@@ -22,7 +22,6 @@ The following 19 Python design principles are very applicable here:
 18. If the implementation is hard to explain, it's a bad idea.
 19. If the implementation is easy to explain, it may be a good idea.
 ```
-from [Zen of Python](https://peps.python.org/pep-0020/#the-zen-of-python)
 
 ## SOLID
 
