@@ -6,6 +6,7 @@ Table of Contents:
   - [Why Naming Conventions are Important](#why-naming-conventions-are-important)
     - [Names are Long Lived](#names-are-long-lived)
     - [Names are Contracts](#names-are-contracts)
+    - [Good Naming Rules](#good-naming-rules)
   - [Java and/or Kotlin](#java-andor-kotlin)
     - [Boolean](#boolean)
     - [DateTime](#datetime)
@@ -45,6 +46,54 @@ Data structures are meant to last much longer than application logic.
 ### Names are Contracts
 
 Once they are set, changing them may break dependent applications. This is even more reason to name things properly before the first use.
+
+### Good Naming Rules
+
+1. Indicate Purpose
+
+```
+❌ val date = getDate() // expiration date
+✅ val expirationDate = getDate()
+```
+
+2. Avoid Disinformation
+
+```
+❌ List<Account> accountList = new LinkedList<>() // might not be a list
+✅ List<Account> accounts = new LinkedList<>()
+```
+
+3. Add Meaning
+
+```
+   // what kind of data?
+❌ fun processData(data: String) { ... }
+   // clear meaning
+✅ fun processUserData(data: String) { ... }
+```
+
+4. Searchable
+
+```
+   // generation year, month, day, hour, minute, second
+❌ int genymdhms
+
+   // clear and pronounceable name
+✅ int generationTimestamp
+```
+
+5. Add Context
+
+```
+✅ fun save(name: String) { ... }
+✅ fun saveCustomerName(n: String) { ... }
+```
+
+6. Find a Balance
+
+```
+class EfficientStringHandlingController { ... }
+```
 
 ## Java and/or Kotlin
 
