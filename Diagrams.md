@@ -12,6 +12,7 @@ Each component of a diagram will have arrows connecting it to other components a
 
 Example:
 
+![image](https://github.com/user-attachments/assets/746099ef-ead5-4a37-a775-dd586e84ee22)
 ![0_aEbMVqXwMwYgWDqu](https://user-images.githubusercontent.com/627874/188792875-ec800dc6-68c5-407b-9b76-0dcf359300f7.jpg)
 
 See also:
