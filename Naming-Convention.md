@@ -190,6 +190,10 @@ References:
 - [Beautiful REST+JSON APIs by Les Hazlewood](https://www.youtube.com/watch?v=MiOSzpfP1Ww)
 - [Top 5 RESTful API Design Best Practices by Vladimir Sidorenko](https://gearheart.io/articles/restful-api-design-best-practices/)
 - [REST API Best Practices and Endpoint Design Examples by Kolade Chris](https://www.freecodecamp.org/news/rest-api-best-practices-rest-endpoint-design-examples/)
+- Developer Docs:
+  - [Stripe](https://docs.stripe.com/)
+  - [Twilio](https://www.twilio.com/docs)
+  - [Airtable](https://airtable.com/developers/web/api/introduction)
 
 ### HTTP Methods
 
