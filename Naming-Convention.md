@@ -171,7 +171,7 @@ Notes:
 ## REST API Request or Response
 
 - Should always be in [JSON](https://en.wikipedia.org/wiki/JSON) format.
-- Use `snake_case` style.
+- Use `snake_case` style[^1].
   - see: [docs/decisions/0005_json_property_naming_strategy.md](https://github.com/vonix-id/engine2/blob/main/docs/decisions/0005_json_property_naming_strategy.md)
 - Suffix your domain model classes with `Request` or `Response` appropriately.
   - e.g. `UpdateAccountRequest` and `UpdateAccountResponse`.
@@ -179,6 +179,8 @@ Notes:
 - Always ensure that `Request` body and all of its fields are nullable:
   - User might not send the correctly formatted request body.
   - Fields are filled with invalid format or data types (e.g. number fields with strings, etc.).
+
+[^1]: Starting in V2.
 
 ## REST API Design
 
