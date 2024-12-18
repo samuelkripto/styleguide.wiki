@@ -23,6 +23,7 @@
   * [#Custom HTTP Headers](Naming-Convention#custom-http-headers)
   * [#Unit Tests](Naming-Convention#unit-tests)
   * [#Database](Naming-Convention#database)
+* [[Logging]]
 * Release Process
   * [[Versioning]]
   * [[Stability]]
