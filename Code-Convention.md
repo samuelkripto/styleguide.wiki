@@ -24,7 +24,7 @@ Coding conventions/guidelines are [a set of guidelines](https://en.wikipedia.org
 
 ## Indentation
 
-We use [spaces](https://hoffa.medium.com/400-000-github-repositories-1-billion-files-14-terabytes-of-code-spaces-or-tabs-7cfe0b5dd7fd#.fswbmzt2l), not [tabs](https://www.youtube.com/watch?v=SsoOG6ZeyUI).
+We use [spaces](https://hoffa.medium.com/400-000-github-repositories-1-billion-files-14-terabytes-of-code-spaces-or-tabs-7cfe0b5dd7fd#.fswbmzt2l), not [tabs](https://youtu.be/oRva7UxGQDw?si=m3DWX6CnjK61A2ac).
 
 Regarding whitespace, follow the approach below (ordered by priority):
 
