@@ -7,13 +7,13 @@ Table of Contents:
     - [Names are Long Lived](#names-are-long-lived)
     - [Names are Contracts](#names-are-contracts)
     - [Good Naming Rules](#good-naming-rules)
+  - [SwiftUI](#SwiftUI)
   - [Java and/or Kotlin](#java-andor-kotlin)
     - [Boolean](#boolean)
     - [DateTime](#datetime)
     - [Function Name Prefix for Converting and Casting](#function-name-prefix-for-converting-and-casting)
     - [Interfaces](#interfaces)
     - [`.not()` Operator Function](#not-operator-function)
-- [SwiftUI]
   - [REST API Request or Response](#rest-api-request-or-response)
   - [REST API Design](#rest-api-design)
     - [HTTP Methods](#http-methods)
@@ -96,6 +96,95 @@ Once they are set, changing them may break dependent applications. This is even 
 class EfficientStringHandlingController { ... }
 ```
 
+## SwiftUI 
+This section outlines specific naming conventions for SwiftUI components to maintain consistency across the project.
+
+### Views
+
+- Use `PascalCase` for view names and end with `View` to indicate their type. Example:
+  ```swift
+  struct LoginView: View {
+      var body: some View {
+          Text("Login")
+      }
+  }
+  ```
+
+### Modifiers
+
+- Use descriptive names that indicate the purpose of the modifier. Example:
+  ```swift
+  extension View {
+      func roundedCorners(_ radius: CGFloat) -> some View {
+          self.cornerRadius(radius)
+      }
+  }
+  ```
+
+### Observable Objects and Models
+
+- Use `PascalCase` for class and struct names, and indicate their purpose. Example:
+  ```swift
+  class UserViewModel: ObservableObject {
+      @Published var username: String = ""
+  }
+  ```
+
+### Environment Keys
+
+- Use descriptive names and suffix with `Key`. Example:
+  ```swift
+  struct CustomFontKey: EnvironmentKey {
+      static let defaultValue: Font = .body
+  }
+  ```
+
+### Constants
+
+- Use `camelCase` for constants within SwiftUI files and prefix them with `static` if they are part of a struct. Example:
+  ```swift
+  struct Constants {
+      static let padding: CGFloat = 16.0
+  }
+  ```
+
+---
+
+## Content Sections
+
+### Use Headings for Structure
+
+- Start each page with a `#` heading for the title, followed by `##` and `###` for subheadings. Example:
+  ```markdown
+  # General Guidelines
+
+  ## Clarity Over Brevity
+  Use descriptive names that clearly convey purpose, even if longer.
+
+  ## Avoid Abbreviations
+  Prefer full words unless abbreviations are widely recognized.
+  ```
+
+### Code Blocks
+
+- Use fenced code blocks for Swift examples. Specify the language (`swift`) to enable syntax highlighting. Example:
+  ```swift
+  struct LoginView: View {
+      var body: some View {
+          Text("Login")
+      }
+  }
+  ```
+
+### Lists
+
+- Use ordered lists for step-by-step instructions and unordered lists for general points. Example:
+  ```markdown
+  - Use descriptive file names.
+  - Follow a logical hierarchy.
+  ```
+
+
 ## Java and/or Kotlin
 
 - Generally follows the official [Kotlin](https://kotlinlang.org/docs/coding-conventions.html)
@@ -168,6 +257,8 @@ Notes:
 - The `.not()` operator might be useful in situations where you want to emphasize the negation
   operation or when dealing with custom data types that overload the `!` operator for different
   purposes.
+
+
 
 ## REST API Request or Response
 
