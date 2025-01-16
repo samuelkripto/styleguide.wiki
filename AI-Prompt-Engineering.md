@@ -13,8 +13,13 @@ This 6-step Prompt Checklist is a proven method for generating highly effective,
 
 Not all steps are necessary, but the more context you provide — the better the results.
 
+## Example
+
+![image](https://github.com/user-attachments/assets/35287410-6708-491c-92db-a5b63b826b98)
+
 ## References
 
 - https://my.ai.se/resources/3170
 - https://danielmiessler.com/blog/how-i-write-prompts
 - https://www.linkedin.com/pulse/prompting-experimenting-markdown-example-test-data-generation-verma-toiuf/
+- https://www.jeffsu.org/mastering-the-perfect-prompt-formula-for-chatgpt-and-google-gemini/
