@@ -30,6 +30,7 @@
 
 ## References
 
+* [[AI Prompt Engineering]]
 * [[Case Style]]
 * [[Diagrams]]
 * [[Emoji]]
