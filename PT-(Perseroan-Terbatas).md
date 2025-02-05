@@ -8,7 +8,7 @@ _sekolah dasar_, **KTP** yang merupakan singkatan dari _kartu tanda penduduk_, *
 merupakan singkatan dari _surat izin mengemudi_, dan **NIP** yang merupakan singkatan dari
 _nomor induk pegawai_.
 
-Selain itu, di Pasal 8 dalam PP 43/2011 tentang tata cara pengajuan dan pemakaian nama perseroan
+Selain itu, di [Pasal 8 dalam PP 43/2011](https://peraturan.go.id/id/pp-no-43-tahun-2011) tentang tata cara pengajuan dan pemakaian nama perseroan
 terbatas mencantumkan:
 
 - Pemakaian Nama Perseroan harus didahului dengan frasa “Perseroan Terbatas” atau disingkat “PT”.
