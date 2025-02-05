@@ -28,7 +28,7 @@ Invalid/wrong:
 - CV. Sinar Mas
 - CV. Kreasindo
 - UD. Sido Muncul
-- UD. Mandiri Karya
+- UD. Mandiri Karya Teknik
 
 Valid/correct:
 
