@@ -1,6 +1,6 @@
 ## Best Practices
 
-* Documentation
+* Documentations
   * [[Design Documentations]]
   * [[Software Documentations]]
 * Development Process
