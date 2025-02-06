@@ -3,6 +3,7 @@
 * Documentations
   * [[Design Documentations]]
   * [[Software Documentations]]
+  * [[QRE Documentations]]
 * Development Process
   * [[Commit Messages]]
   * [[Branching Strategy]]
