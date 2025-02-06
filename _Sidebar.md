@@ -1,5 +1,6 @@
 ## Best Practices
 
+* [[Documentation]]
 * Development Process
   * [[Commit Messages]]
   * [[Branching Strategy]]
