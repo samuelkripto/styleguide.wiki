@@ -4,8 +4,8 @@
   * [Product Manager](Product-Manager-Documentations)
   * [System Analysts](System-Analyst-Documentations)
   * [Design](Design-Documentations)
-  * [Software Documentations](Software-Documentations)
-  * [QRE Documentations](QRE-Documentations)
+  * [Development](Software-Documentations)
+  * [QRE](QRE-Documentations)
 * Development Process
   * [[Commit Messages]]
   * [[Branching Strategy]]
