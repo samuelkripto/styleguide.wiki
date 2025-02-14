@@ -7,16 +7,16 @@ Table of Contents:
     - [Names are Long Lived](#names-are-long-lived)
     - [Names are Contracts](#names-are-contracts)
     - [Good Naming Rules](#good-naming-rules)
+  - [Content Sections](#content-sections)
+    - [Use Headings for Structure](#use-headings-for-structure)
+    - [Code Blocks](#code-blocks)
+    - [Lists](#lists)
   - [SwiftUI](#swiftui)
     - [Views](#views)
     - [Modifiers](#modifiers)
     - [Observable Objects and Models](#observable-objects-and-models)
     - [Environment Keys](#environment-keys)
     - [Constants](#constants)
-  - [Content Sections](#content-sections)
-    - [Use Headings for Structure](#use-headings-for-structure)
-    - [Code Blocks](#code-blocks)
-    - [Lists](#lists)
   - [Java and/or Kotlin](#java-andor-kotlin)
     - [Boolean](#boolean)
     - [DateTime](#datetime)
@@ -105,6 +105,43 @@ Once they are set, changing them may break dependent applications. This is even 
 class EfficientStringHandlingController { ... }
 ```
 
+## Content Sections
+
+### Use Headings for Structure
+
+- Start each page with a `#` heading for the title, followed by `##` and `###` for subheadings. Example:
+
+  ```markdown
+  # General Guidelines
+
+  ## Clarity Over Brevity
+  Use descriptive names that clearly convey purpose, even if longer.
+
+  ## Avoid Abbreviations
+  Prefer full words unless abbreviations are widely recognized.
+  ```
+
+### Code Blocks
+
+- Use fenced code blocks for code examples. Specify the language (e.g. `swift`) to enable syntax highlighting. Example:
+
+  ```swift
+  struct LoginView: View {
+    var body: some View {
+      Text("Login")
+    }
+  }
+  ```
+
+### Lists
+
+- Use ordered lists for step-by-step instructions and unordered lists for general points. Example:
+
+  ```markdown
+  - Use descriptive file names.
+  - Follow a logical hierarchy.
+  ```
+
 ## SwiftUI
 
 This section outlines specific naming conventions for SwiftUI components to maintain consistency across the project.
@@ -162,46 +199,6 @@ This section outlines specific naming conventions for SwiftUI components to main
     static let padding: CGFloat = 16.0
   }
   ```
-
----
-
-## Content Sections
-
-### Use Headings for Structure
-
-- Start each page with a `#` heading for the title, followed by `##` and `###` for subheadings. Example:
-
-  ```markdown
-  # General Guidelines
-
-  ## Clarity Over Brevity
-  Use descriptive names that clearly convey purpose, even if longer.
-
-  ## Avoid Abbreviations
-  Prefer full words unless abbreviations are widely recognized.
-  ```
-
-### Code Blocks
-
-- Use fenced code blocks for code examples. Specify the language (e.g. `swift`) to enable syntax highlighting. Example:
-
-  ```swift
-  struct LoginView: View {
-    var body: some View {
-      Text("Login")
-    }
-  }
-  ```
-
-### Lists
-
-- Use ordered lists for step-by-step instructions and unordered lists for general points. Example:
-
-  ```markdown
-  - Use descriptive file names.
-  - Follow a logical hierarchy.
-  ```
-
 
 ## Java and/or Kotlin
 
