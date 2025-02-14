@@ -167,12 +167,12 @@ This section outlines specific naming conventions for SwiftUI components to main
 
 ### Code Blocks
 
-- Use fenced code blocks for Swift examples. Specify the language (`swift`) to enable syntax highlighting. Example:
+- Use fenced code blocks for code examples. Specify the language (e.g. `swift`) to enable syntax highlighting. Example:
   ```swift
   struct LoginView: View {
-      var body: some View {
-          Text("Login")
-      }
+    var body: some View {
+      Text("Login")
+    }
   }
   ```
 
