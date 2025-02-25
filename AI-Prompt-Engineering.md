@@ -19,6 +19,7 @@ Not all steps are necessary, but the more context you provide — the better the
 
 ## References
 
+- https://workspace.google.com/resources/ai/writing-effective-prompts/
 - https://my.ai.se/resources/3170
 - https://danielmiessler.com/blog/how-i-write-prompts
 - https://www.linkedin.com/pulse/prompting-experimenting-markdown-example-test-data-generation-verma-toiuf/
