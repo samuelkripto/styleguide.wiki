@@ -208,11 +208,11 @@ This section outlines specific naming conventions for SwiftUI components to main
 
 ### Boolean
 
-For boolean variables, use the prefix `is` or `has`:
+For boolean variables, use the prefix `is`, `has`, or `can`:
 
 - `isEnabled`
-- `isPaid`
 - `hasAccess`
+- `canEdit`
 
 ### DateTime
 
