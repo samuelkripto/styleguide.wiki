@@ -12,7 +12,7 @@ Table of Contents:
 
 ## Zen
 
-The following 19 [Python design principles](https://peps.python.org/pep-0020/#the-zen-of-python) are very applicable here:
+The following 18 [Python design principles](https://peps.python.org/pep-0020/#the-zen-of-python) are very applicable here:
 
 ```text
  1. Beautiful is better than ugly.
@@ -31,8 +31,8 @@ The following 19 [Python design principles](https://peps.python.org/pep-0020/#th
 14. Although that way may not be obvious at first unless you're Dutch.
 15. Now is better than never.
 16. Although never is often better than *right* now.
-18. If the implementation is hard to explain, it's a bad idea.
-19. If the implementation is easy to explain, it may be a good idea.
+17. If the implementation is hard to explain, it's a bad idea.
+18. If the implementation is easy to explain, it may be a good idea.
 ```
 
 ## SOLID
