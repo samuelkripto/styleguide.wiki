@@ -36,8 +36,9 @@
 
 ## References
 
-* [[AI Prompt Engineering]]
-* [[AI Sanity Checks]]
+* AI
+  * [[AI Prompt Engineering]]
+  * [[AI Sanity Checks]]
 * [[Case Style]]
 * [[Diagrams]]
 * [[Emoji]]
