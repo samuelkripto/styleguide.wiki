@@ -12,6 +12,15 @@ Table of Contents:
   - [Image](#image)
   - [enum vs string](#enum-vs-string)
   - [comments](#comments)
+    - [Rule 1: Comments are not Version Control](#rule-1-comments-are-not-version-control)
+    - [Rule 2: Comments should not duplicate the code](#rule-2-comments-should-not-duplicate-the-code)
+    - [Rule 3: Good comments do not excuse unclear code](#rule-3-good-comments-do-not-excuse-unclear-code)
+    - [Rule 4: If you can't write a clear comment, there may be a problem with the code](#rule-4-if-you-cant-write-a-clear-comment-there-may-be-a-problem-with-the-code)
+    - [Rule 5: Comments should dispel confusion, not cause it](#rule-5-comments-should-dispel-confusion-not-cause-it)
+    - [Rule 6: Explain unidiomatic code in comments](#rule-6-explain-unidiomatic-code-in-comments)
+    - [Rule 7: Provide links to the original source of copied code](#rule-7-provide-links-to-the-original-source-of-copied-code)
+    - [Rule 8: Include links to external references where they will be most helpful](#rule-8-include-links-to-external-references-where-they-will-be-most-helpful)
+    - [Rule 9: Add comments when fixing bugs](#rule-9-add-comments-when-fixing-bugs)
 
 ## Overview
 
@@ -90,8 +99,9 @@ Since human makes mistakes, we use tools to enforce coding style consistency. Th
 ## Image
 
 When possible, always use:
-* [WEBP](https://en.wikipedia.org/wiki/WebP) for pixel-based image formats.
-* [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) for vector-based image formats.
+
+- [WEBP](https://en.wikipedia.org/wiki/WebP) for pixel-based image formats.
+- [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics) for vector-based image formats.
 
 ## enum vs string
 
@@ -100,4 +110,187 @@ When possible, always use:
 
 ## comments
 
-- [Comments are not Version Control](https://coding.abel.nu/2012/07/comments-are-not-version-control/)
+These are the 10 rules/best-practices[^1] for writing code comments:
+
+[^1]: [Best practices for writing code comments (Stackoverflow, 2021)](https://stackoverflow.blog/2021/12/23/best-practices-for-writing-code-comments/)
+
+### Rule 1: [Comments are not Version Control](https://coding.abel.nu/2012/07/comments-are-not-version-control/)
+
+It was fine in the 80s (when there are no version control systems), but today it is a code smell.
+
+❌ Example:
+
+```csharp
+// ********************************************************************
+// * Logger helper                                                    *
+// *                                                                  *
+// * 2005-03-01 First Version, Anders Abel                            *
+// * 2007-08-17 Added Console Output, Anders Abel                     *
+// * 2009-12-15 Removed file output, John Doe                         *
+// *                                                                  *
+// * Usage: Call Logger.Write() with string to be logged.             *
+// ********************************************************************
+public static class Logger
+{
+  public static void Write(string message)
+  {
+    //using(StreamWriter writer = new StreamWriter("c:\\temp\\log.txt"))
+    //{
+    //    writer.WriteLine(message);
+    //}
+    Console.WriteLine(message);
+  }
+}
+```
+
+### Rule 2: Comments should not duplicate the code
+
+Comments that add no information have negative value because they:
+
+- Add visual clutter.
+- Take time to write and read.
+- Can become out-of-date.
+
+❌ Example:
+
+```csharp
+i = i + 1; // Add one to i
+```
+
+### Rule 3: Good comments do not excuse unclear code
+
+Common misuse of comments is to provide information that should have been in the code. A simple example is when someone names a variable with a single letter and then adds a comment describing its purpose:
+
+❌ Example:
+
+```csharp
+private static Node getBestChildNode(Node node) {
+  Node n; // best child node candidate
+  for (Node node: node.getChildren()) {
+    // update n if the current state is better
+    if (n == null || utility(node) > utility(n)) {
+      n = node;
+    }
+  }
+  return n;
+}
+```
+
+✅ Example:
+
+```csharp
+private static Node getBestChildNode(Node node) {
+  Node bestNode;
+  for (Node currentNode: node.getChildren()) {
+    if (bestNode == null || utility(currentNode) > utility(bestNode)) {
+      bestNode = currentNode;
+    }
+  }
+  return bestNode;
+}
+```
+
+As Kernighan and Plauger wrote in The Elements of Programming Style:
+
+> "Don't comment bad code — rewrite it."
+
+### Rule 4: If you can't write a clear comment, there may be a problem with the code
+
+[Kernighan's Law](https://github.com/dwmkerr/hacker-laws#kernighans-law):
+
+> Debugging is twice as hard as writing the code in the first place.
+> Therefore, if you write the code as cleverly as possible, you are, by definition,
+> not smart enough to debug it.
+
+Instead, rewrite the code to something you understand well enough to explain or, better yet, that is straightforward.
+
+### Rule 5: Comments should dispel confusion, not cause it
+
+A story from Steven Levy's Hackers: Heroes of the Computer Revolution:
+
+> [Peter Samson] was particularly obscure in refusing to add comments to his source code explaining
+> what he was doing at a given time. One well-distributed program Samson wrote went on for hundreds
+> of assembly-language instructions, with only one comment beside an instruction that contained the
+> number 1750. The comment was RIPJSB, and people racked their brains about its meaning until
+> someone figured out that 1750 was the year Bach died, and that Samson had written an abbreviation
+> for Rest In Peace Johann Sebastian Bach.
+
+### Rule 6: Explain unidiomatic code in comments
+
+A judgment call needs to be made as to whether code requires explanation.
+When learning Kotlin, I encountered code in an Android tutorial of the form:
+
+```kotlin
+if (b == true)
+```
+
+I immediately wondered whether it could be replaced with (as one would do in Java):
+
+```kotlin
+if (b)
+```
+
+After a little research, I learned that nullable Boolean variables are explicitly compared to true
+in order to avoid an ugly null check:
+
+```kotlin
+if (b != null && b)
+```
+
+I recommend not including comments for common idioms unless writing a tutorial specifically for novices.
+
+### Rule 7: Provide links to the original source of copied code
+
+Including a reference to the source enables future readers to get the full context, such as:
+
+- What problem was being solved?
+- Who provided the code?
+- Why the solution is recommended?
+- What commenters thought of it?
+- Whether it still works?
+- How it can be improved?
+
+❌ Example:
+
+```java
+// Magical formula taken from a stackoverflow post,
+// reputedly related to human vision perception.
+return (int) (0.3 * red + 0.59 * green + 0.11 * blue);
+```
+
+✅ Example:
+
+```java
+// Converts a Drawable to Bitmap. via https://stackoverflow.com/a/46018816/2219998.
+```
+
+### Rule 8: Include links to external references where they will be most helpful
+
+Links to standards and other documentation can help readers understand the problem your code is solving.
+
+✅ Example:
+
+```java
+// http://tools.ietf.org/html/rfc4180 suggests that CSV lines
+// should be terminated by CRLF, hence the \r\n.
+csvStringBuilder.append("\r\n");
+```
+
+### Rule 9: Add comments when fixing bugs
+
+Comments should be added not just when initially writing code but also when modifying it,
+especially fixing bugs.
+
+✅ Example:
+
+```java
+ // NOTE: At least in Firefox 2, if the user drags outside of the browser window,
+  // mouse-move (and even mouse-down) events will not be received until
+  // the user drags back inside the window. A workaround for this issue
+  // exists in the implementation for onMouseLeave().
+  @Override
+  public void onMouseMove(Widget sender, int x, int y) { .. }
+```
+
+Not only does the comment help the reader understand the code in the current and referenced methods,
+it is helpful for determining whether the code is still needed and how to test it.
