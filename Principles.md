@@ -3,12 +3,23 @@
 Table of Contents:
 
 - [Principles](#principles)
+  - [UNIX](#unix)
   - [Zen](#zen)
   - [SOLID](#solid)
   - [Additional Principles](#additional-principles)
     - [DRY (Don't Repeat Yourself)](#dry-dont-repeat-yourself)
     - [KISS (Keep It Simple Stupid)](#kiss-keep-it-simple-stupid)
   - [Twelve-Factor App](#twelve-factor-app)
+
+## UNIX
+
+The following [UNIX philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) are very applicable here:
+
+```text
+- Write programs that do one thing and do it well.
+- Write programs to work together.
+- Write programs to handle text streams, because that is a universal interface.
+```
 
 ## Zen
 
