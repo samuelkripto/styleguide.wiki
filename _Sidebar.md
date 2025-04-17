@@ -12,6 +12,7 @@
   * [[Pull Request]]
   * [[Code Review]]
 * [[Principles]]
+  * [#UNIX](Principles#unix)
   * [#Zen](Principles#zen)
   * [#SOLID](Principles#solid)
   * [#DRY & KISS](Principles#additional-principles)
