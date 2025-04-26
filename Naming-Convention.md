@@ -1,5 +1,13 @@
 # Naming Convention
 
+There are only 2 hard problems in Computer Science:
+
+```text
+0. cache invalidation
+1. naming things
+2. off-by-1 errors
+```
+
 Table of Contents:
 
 - [Naming Convention](#naming-convention)
