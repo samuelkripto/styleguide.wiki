@@ -69,49 +69,49 @@ Once they are set, changing them may break dependent applications. This is even 
 
 1. Indicate Purpose
 
-```kotlin
-❌ val date = getDate() // expiration date
-✅ val expirationDate = getDate()
-```
+   ```kotlin
+   ❌ val date = getDate() // expiration date
+   ✅ val expirationDate = getDate()
+   ```
 
 2. Avoid Disinformation
 
-```kotlin
-❌ List<Account> accountList = new LinkedList<>() // might not be a list
-✅ List<Account> accounts = new LinkedList<>()
-```
+   ```kotlin
+   ❌ List<Account> accountList = new LinkedList<>() // might not be a list
+   ✅ List<Account> accounts = new LinkedList<>()
+   ```
 
 3. Add Meaning
 
-```kotlin
-   // what kind of data?
-❌ fun processData(data: String) { ... }
-   // clear meaning
-✅ fun processUserData(data: String) { ... }
-```
+   ```kotlin
+      // what kind of data?
+   ❌ fun processData(data: String) { ... }
+      // clear meaning
+   ✅ fun processUserData(data: String) { ... }
+   ```
 
 4. Searchable
 
-```kotlin
-   // generation year, month, day, hour, minute, second
-❌ int genymdhms
+   ```kotlin
+      // generation year, month, day, hour, minute, second
+   ❌ int genymdhms
 
-   // clear and pronounceable name
-✅ int generationTimestamp
-```
+      // clear and pronounceable name
+   ✅ int generationTimestamp
+   ```
 
 5. Add Context
 
-```kotlin
-✅ fun save(name: String) { ... }
-✅ fun saveCustomerName(n: String) { ... }
-```
+   ```kotlin
+   ✅ fun save(name: String) { ... }
+   ✅ fun saveCustomerName(n: String) { ... }
+   ```
 
 6. Find a Balance
 
-```kotlin
-class EfficientStringHandlingController { ... }
-```
+   ```kotlin
+   class EfficientStringHandlingController { ... }
+   ```
 
 ## Content Sections
 
