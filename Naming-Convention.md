@@ -1,6 +1,6 @@
 # Naming Convention
 
-There are only 2 hard problems in Computer Science:
+There are only [2 hard problems in Computer Science](https://martinfowler.com/bliki/TwoHardThings.html):
 
 ```text
 0. cache invalidation
