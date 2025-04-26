@@ -19,6 +19,12 @@ Table of Contents:
     - [Use Headings for Structure](#use-headings-for-structure)
     - [Code Blocks](#code-blocks)
     - [Lists](#lists)
+  - [General Naming Conventions](#general-naming-conventions)
+    - [Capitalizing Compound Words and Common Terms](#capitalizing-compound-words-and-common-terms)
+    - [Word Choice](#word-choice)
+    - [Abbreviations](#abbreviations)
+    - [Acronyms](#acronyms)
+    - [Naming New Versions of Existing APIs](#naming-new-versions-of-existing-apis)
   - [SwiftUI](#swiftui)
     - [Views](#views)
     - [Modifiers](#modifiers)
@@ -115,6 +121,8 @@ Once they are set, changing them may break dependent applications. This is even 
 
 ## Content Sections
 
+The following are some guidelines on structuring a markdown document.
+
 ### Use Headings for Structure
 
 - Start each page with a `#` heading for the title, followed by `##` and `###` for subheadings. Example:
@@ -149,6 +157,78 @@ Once they are set, changing them may break dependent applications. This is even 
   - Use descriptive file names.
   - Follow a logical hierarchy.
   ```
+
+## General Naming Conventions
+
+Generally follows the same guidelines from [Microsoft](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions).
+
+### Capitalizing Compound Words and Common Terms
+
+- ❌️ DO NOT capitalize each word in so-called closed-form compound words.
+  Treat a closed-form compound word as a single word.
+
+| ✔️️ Good       | ❌️ Bad                       |
+|---------------|------------------------------|
+| `callback`    | `CallBack`, `callBack`       |
+| `canceled`    | `cancelled`                  |
+| `email`       | `EMail`, `eMail`             |
+| `endpoint`    | `EndPoint`, `endPoint`       |
+| `filename`    | `FileName`, `fileName`       |
+| `gridline`    | `GridLine`, `gridLine`       |
+| `hashtable`   | `HashTable`, `hashTable`     |
+| `id`          | `ID`                         |
+| `indexes`     | `indices`                    |
+| `metadata`    | `MetaData`, `metaData`       |
+| `ok`          | `OK`                         |
+| `pi`          | `PI`                         |
+| `placeholder` | `PlaceHolder`, `placeHolder` |
+| `username`    | `UserName`,`userName`        |
+| `whitespace`  | `WhiteSpace`,`whiteSpace`    |
+
+### Word Choice
+
+- ✔️️ DO choose easily readable identifier names.
+  For example, a property named `HorizontalAlignment` is more English-readable than `AlignmentHorizontal`.
+- ✔️️ DO favor readability over brevity.
+  For example, the property name `CanScrollHorizontall` is better than `ScrollableX` (an obscure reference to the X-axis).
+- ❌️ DO NOT use underscores, hyphens, or any other nonalphanumeric characters.
+- ❌️ DO NOT use Hungarian notation.
+- ❌️ AVOID using identifiers that conflict with keywords of widely used programming languages.
+- ✔️️ DO use semantically interesting names rather than language-specific keywords for type names.
+  For example, `GetLength` is a better name than `GetInt`.
+
+### Abbreviations
+
+- ❌️ DO NOT use abbreviations or contractions as part of identifier names.
+  For example, use `GetWindow` rather than `GetWin`.
+- ❌️ DO NOT use any acronyms that are not widely accepted, and even if they are, only when necessary.
+- When appropriate, use well-known acronyms to replace lengthy phrase names.
+  For example, use `UI` for User Interface, or `OLAP` for On-line Analytical Processing.
+
+### Acronyms
+
+- Two letter acronyms (like `IO` or `DB`), should have the same case for both letters.
+  For example, for PascalCase identifiers (like a class name) you might have `DBRate` instead of
+  `DbRate`, while for a camelCase identifier (like a local variable) you might have `ioChannel`.
+- Three letters or longer acronyms use mixed case.
+  For example, for PascalCase identifiers (like a class name) you might have `XmlDocument` instead
+  of `XMLDocument`, while for a camelCase identifier (like a local variable) you might have
+  `httpRequest`.
+
+### Naming New Versions of Existing APIs
+
+- ✔️️ DO use a name similar to the old API when creating new versions of an existing API.
+  This helps to highlight the relationship between the APIs.
+- ✔️️ DO prefer adding a suffix rather than a prefix to indicate a new version of an existing API.
+  This will assist discovery when browsing documentation, or using autocomplete. The old version
+  of the API will be organized close to the new APIs, because most browsers and autocomplete show
+  identifiers in alphabetical order.
+- ✔️️ CONSIDER using a brand new, but meaningful identifier, instead of adding a suffix or a prefix.
+- ✔️️ DO use a numeric suffix to indicate a new version of an existing API, particularly if the
+  existing name of the API is the only name that makes sense (i.e. if it is an industry standard)
+  and if adding any meaningful suffix (or changing the name) is not a appropriate option.
+- ❌️ DO NOT use the "Ex" (or a similar) suffix for an identifier to distinguish it from an earlier
+  version of the same API.
 
 ## SwiftUI
 
