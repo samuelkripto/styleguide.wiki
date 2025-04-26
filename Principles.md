@@ -3,7 +3,7 @@
 Table of Contents:
 
 - [Principles](#principles)
-  - [UNIX](#unix)
+  - [Unix](#unix)
   - [Zen](#zen)
   - [SOLID](#solid)
   - [Additional Principles](#additional-principles)
@@ -13,7 +13,7 @@ Table of Contents:
 
 ## UNIX
 
-The following [UNIX philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) are very applicable here:
+The following [Unix philosophy](https://en.wikipedia.org/wiki/Unix_philosophy) are very applicable here:
 
 ```text
 - Write programs that do one thing and do it well.
