@@ -40,6 +40,7 @@
 * AI
   * [[AI Prompt Engineering]]
   * [[AI Sanity Checks]]
+  * [[AI Assistant]]
 * [[Case Style]]
 * [[Diagrams]]
 * [[Emoji]]
