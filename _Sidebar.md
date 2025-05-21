@@ -45,4 +45,5 @@
 * [[Diagrams]]
 * [[Emoji]]
 * [[HTTP Status Codes]]
+* [[Markdown Status Badges]]
 * [[PT (Perseroan Terbatas)]]
