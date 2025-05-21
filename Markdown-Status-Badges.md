@@ -11,9 +11,9 @@
 
 ## Stability
 
-| Status                                                   | Description                                                                                                                                                |
-|----------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![experimental](https://kotl.in/badges/experimental.svg) | _"try it only in toy projects"_.                                                                                                                           |
-| ![alpha](https://kotl.in/badges/alpha.svg)               | _"use at your own risk, expect migration issues"_                                                                                                          |
-| ![beta](https://kotl.in/badges/beta.svg)                 | _"you can use it, we will do our best to minimize migration issues for you"_.<br>It is almost done (but it is not 100% finished), so changes are possible. |
-| ![stable](https://kotl.in/badges/stable.svg)             | _"use it even in most conservative scenarios"_.<br>It is done, and we will be evolving it with backward compatibility.                                     |
+| Status                                                   | Description                                                                                                                                                | Code                                                       |
+|----------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|
+| ![experimental](https://kotl.in/badges/experimental.svg) | _"try it only in toy projects"_.                                                                                                                           | `![experimental](https://kotl.in/badges/experimental.svg)` |
+| ![alpha](https://kotl.in/badges/alpha.svg)               | _"use at your own risk, expect migration issues"_                                                                                                          | `![alpha](https://kotl.in/badges/alpha.svg)`               |
+| ![beta](https://kotl.in/badges/beta.svg)                 | _"you can use it, we will do our best to minimize migration issues for you"_.<br>It is almost done (but it is not 100% finished), so changes are possible. | `![beta](https://kotl.in/badges/beta.svg)`                 |
+| ![stable](https://kotl.in/badges/stable.svg)             | _"use it even in most conservative scenarios"_.<br>It is done, and we will be evolving it with backward compatibility.                                     | `![stable](https://kotl.in/badges/stable.svg)`             |
