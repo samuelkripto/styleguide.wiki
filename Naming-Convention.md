@@ -291,8 +291,8 @@ This section outlines specific naming conventions for SwiftUI components to main
 ## Java and/or Kotlin
 
 - Generally follows the official [Kotlin](https://kotlinlang.org/docs/coding-conventions.html)
-  coding conventions, but with minor revisions (e.g. [two spaces instead of four spaces](https://github.com/vonix-id/styleguide/wiki/Code-Convention#indentation)).
-- Our Kotlin coding convention rules (and revisions) are defined in [`detekt-config.yml`](https://github.com/vonix-id/styleguide/blob/main/detekt-config.yml).
+  coding conventions, but with minor revisions (e.g. [two spaces instead of four spaces](https://github.com/samuelkripto/styleguide/wiki/Code-Convention#indentation)).
+- Our Kotlin coding convention rules (and revisions) are defined in [`detekt-config.yml`](https://github.com/samuelkripto/styleguide/blob/main/detekt-config.yml).
 
 ### Boolean
 
@@ -365,7 +365,7 @@ Notes:
 
 - Should always be in [JSON](https://en.wikipedia.org/wiki/JSON) format.
 - Use `snake_case` style[^1].
-  - see: [docs/decisions/0005_json_property_naming_strategy.md](https://github.com/vonix-id/engine2/blob/main/docs/decisions/0005_json_property_naming_strategy.md)
+  - see: [docs/decisions/0005_json_property_naming_strategy.md](https://github.com/samuelkripto/engine2/blob/main/docs/decisions/0005_json_property_naming_strategy.md)
 - Suffix your domain model classes with `Request` or `Response` appropriately.
   - e.g. `UpdateAccountRequest` and `UpdateAccountResponse`.
   - Don't use `DTO`, `JDO`, `Bean`, or any other silly suffixes.
