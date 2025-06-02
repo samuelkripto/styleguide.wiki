@@ -8,8 +8,6 @@ A good error message should contain the following three pieces of information:
 
 ## General recommendations:
 
-Here's a more concise version of your bullet points:
-
 * **Uniform voice and style**: Maintain a consistent style in error messages, including voice, casing, and punctuation, to improve readability.
 * **One concept, one term**: Use a single, consistent term for each concept across all error messages and documentation to prevent confusion.
 * **Do not localize error messages**: Keep error messages in English for developers; if localization is needed, include a common error code for easier searching.
