@@ -4,7 +4,7 @@ A good error message should contain the following three pieces of information:
 
 1. _Context_: What led to the error? What was the code trying to do when it failed?
 2. _The error itself_: What exactly failed?
-3. _Mitigation_: What needs to be done in order to overcome the error?
+3. _Mitigation_: What needs to be done to overcome the error?
 
 ## General recommendations:
 
