@@ -30,6 +30,7 @@
   * [#Custom HTTP Headers](Naming-Convention#custom-http-headers)
   * [#Unit Tests](Naming-Convention#unit-tests)
   * [#Database](Naming-Convention#database)
+* [[Error Message]]
 * [[Logging]]
 * Release Process
   * [[Versioning]]
