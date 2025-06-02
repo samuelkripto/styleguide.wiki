@@ -5,12 +5,23 @@ The following are some recommended prompt library for use in IntelliJ.
 ## Commit Message Generation
 
 ```markdown
-## Instruction
+## Instructions
 
 - Use conventional commit format (<type>([scope]): <subject>).
-  - List of acceptable _type_ are: feat, fix, docs, style, refactor, perf, test, build, ci, chore, or revert.
-  - _scope_ is an optional contextual information regarding the scope of the commit.
-  - _subject_ is the summary/description in present tense.
+  - List of acceptable `type` are:
+    - `feat` for a new feature.
+    - `fix` for a bug fix.
+    - `docs` for documentation changes.
+    - `style` for code changes/formatting without changing code logic.
+    - `refactor` for code changes without adding features or fixing bugs.
+    - `perf` for performance optimizations and improvements.
+    - `test` for adding or correcting tests.
+    - `build` for changes that affect the build system or external dependencies.
+    - `ci` for changes to our CI configuration files or scripts.
+    - `chore` for other changes that do not modify source or test files.
+    - `revert` for reverting a previous commit.
+  - `scope` is an optional contextual information regarding the scope of the commit.
+  - `subject` is the summary/description in present tense.
 - Avoid overly verbose descriptions or unnecessary details.
 - Do not add backticks ('`') at the beginning and at the end of the commit message.
 
