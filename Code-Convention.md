@@ -21,6 +21,7 @@ Table of Contents:
     - [Rule 7: Provide links to the original source of copied code](#rule-7-provide-links-to-the-original-source-of-copied-code)
     - [Rule 8: Include links to external references where they will be most helpful](#rule-8-include-links-to-external-references-where-they-will-be-most-helpful)
     - [Rule 9: Add comments when fixing bugs](#rule-9-add-comments-when-fixing-bugs)
+  - [Kotlin Utility classes vs. Extension functions](#kotlin-utility-classes-vs-extension-functions)
 
 ## Overview
 
@@ -294,3 +295,50 @@ especially fixing bugs.
 
 Not only does the comment help the reader understand the code in the current and referenced methods,
 it is helpful for determining whether the code is still needed and how to test it.
+
+## Kotlin Utility classes vs. Extension functions
+
+In Kotlin, _utility classes_ (objects with static-like helpers) are rarely the first choice. Kotlin
+was designed to make top-level functions and extension functions the default way to express this
+kind of logic.
+
+- Kotlin-idiomatic _best practice_ is to prefer extension and top-level functions.
+- Use a utility class/object only when you need state, DI, polymorphism, or Java-oriented static
+  exposure.
+
+When to use extension functions?
+
+- You’re adding behavior that conceptually belongs to an existing type without modifying it.
+- The function primarily depends on the receiver (e.g., `Account.requireNormalStatus()`,
+  `UserDetails.hasAuthority(...)`).
+- The API reads better at call sites and becomes discoverable through dot-completion.
+- The function is stateless and pure; no need for constructor-injected collaborators.
+
+When to use top-level functions?
+
+- The function doesn’t conceptually _belong_ to a single receiver type or uses multiple parameters
+  equally.
+- You want a simple, testable, static function without introducing a type just to host it.
+- You can group them by feature in files (e.g., `AccountValidators.kt`, `AccessControl.kt`).
+
+When a utility class/object is appropriate?
+
+- You need a singleton with state or dependencies (caching, configuration, injected services).
+- You want polymorphism via interfaces/strategies (test doubles, multiple implementations).
+- You must expose JVM static methods for Java callers or annotations (`@file:JvmName`, `@JvmStatic`)
+  are desired.
+- You need a stable, explicit namespace for discoverability or to avoid name clashes.
+
+Trade-offs to consider?
+
+- **Discoverability**: Extensions on Account/UserDetails surface nicely in IDE completion; top-level
+  functions are discoverable by file/package. Utility objects add an extra qualifier but can serve
+  as a namespace.
+- **Testability**: Extension and top-level functions are static at bytecode level (easy to call,
+  hard to mock). If you need mocking, prefer injecting a service instead of static utilities.
+- **Interop**: If Java callers need static methods, either provide a utility object with
+  `@JvmStatic` or use `@file:JvmName` for top-level functions.
+- **Organization**: Group by receiver and responsibility. Example:
+  - `AccountExtensions.kt` for behavior (`getAuthorities`, `getMfaStatus`, `toAccountDetails`)
+  - `AccountValidators.kt` for require/validate functions (as extensions or top-level)
+  - `SecurityExtensions.kt` for UserDetails/Authentication helpers
