@@ -1,6 +1,6 @@
 # Prompt Library
 
-The following are some recommended prompt library for use in IntelliJ.
+The following are some recommended AI prompt library for [Git commit messages](Commit-Messages).
 
 ## Commit Message Generation
 
