@@ -475,7 +475,7 @@ RESTful APIs should not include a period to indicate a file extension. Instead, 
 
 ## Custom HTTP Headers
 
-- The official RFC recommendation ([RFC 6648, June 2012](https://www.rfc-editor.org/rfc/rfc6648)), recommends to **not** use the `X-` prefix.
+- The official RFC recommendation ([RFC 6648, June 2012](https://datatracker.ietf.org/doc/html/rfc6648)), recommends to **not** use the `X-` prefix.
 - Name custom headers _sensibly_.
 - The `X-` prefix was an old RFC recommendation ([RFC 2047](http://www.ietf.org/rfc/rfc2047.txt)) (e.g. `x-gzip`).
 
