@@ -111,9 +111,9 @@ When possible, always use:
 
 ## comments
 
-These are the 10 rules/best-practices[^1] for writing code comments:
+These are the 10 rules/best-practices[^codecomments] for writing code comments:
 
-[^1]: [Best practices for writing code comments (Stackoverflow, 2021)](https://stackoverflow.blog/2021/12/23/best-practices-for-writing-code-comments/)
+[^codecomments]: [Best practices for writing code comments (Stackoverflow, 2021)](https://stackoverflow.blog/2021/12/23/best-practices-for-writing-code-comments/)
 
 ### Rule 1: [Comments are not Version Control](https://coding.abel.nu/2012/07/comments-are-not-version-control/)
 
