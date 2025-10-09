@@ -20,7 +20,7 @@ bukan “PT.”, “P.T.”, atau “P.T”.
 
 ## Examples
 
-Invalid/wrong:
+❌️ Invalid/wrong:
 
 - PT. Semen Indonesia
 - PT. Semen Padang
@@ -30,7 +30,7 @@ Invalid/wrong:
 - UD. Sido Muncul
 - UD. Mandiri Karya Teknik
 
-Valid/correct:
+✅️ Valid/correct:
 
 - PT Semen Indonesia
 - PT Semen Padang
