@@ -24,3 +24,4 @@ Not all steps are necessary, but the more context you provide — the better the
 - https://danielmiessler.com/blog/how-i-write-prompts
 - https://www.linkedin.com/pulse/prompting-experimenting-markdown-example-test-data-generation-verma-toiuf/
 - https://www.jeffsu.org/mastering-the-perfect-prompt-formula-for-chatgpt-and-google-gemini/
+- https://ai.google.dev/gemini-api/docs/image-generation#prompt-guide
