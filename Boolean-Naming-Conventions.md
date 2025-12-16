@@ -98,6 +98,11 @@ A noun by itself usually implies an object (String, Class, Dictionary), not a bo
 * **Bad:** `user`, `answer`, `file`
 * **Good:** `isUser`, `hasAnswer`, `fileExists`
 
+### 🚫 Third-person Singular Question Form
+
+* **Acceptable:** `doesFileExist` (Valid, answers Yes/No), `doesSupportHdr`
+* **Better:** `fileExists`, `hasFile`, `supportsHdr`
+
 ## 4. Language-Specific Reference Table
 
 Conventions vary slightly by language ecosystem. Adhere to the standard of the language you are writing in.
