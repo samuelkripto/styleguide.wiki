@@ -19,7 +19,7 @@ When placed inside a conditional statement (`if`), the code should read like a n
 
 While `is` is the most common prefix, it is not always the most accurate. Choose the auxiliary verb that best describes the **nature** of the boolean.
 
-### A. State & Identity (`is`, `has`, `exists`)
+### A. State & Identity (`is`, `has`, `uses`, `exists`)
 
 Use these for current properties or ownership.
 
@@ -27,6 +27,10 @@ Use these for current properties or ownership.
 | :--- | :--- | :--- |
 | **`is`** | General state or identity. | `isValid`, `isVisible`, `isAdmin` |
 | **`has`** | Ownership or containment. | `hasChildren`, `hasErrors`, `hasAccess` |
+| **`uses`** | Is it currently employing X? | `usesEncryption`, `usesCache` |
+
+| Suffix | Usage | Example |
+| :--- | :--- | :--- |
 | **`exists`** | Existence checks (often DB/File). | `fileExists`, `recordExists` |
 
 ### B. Capabilities & Permissions (`can`, `allows`, `supports`, `requires`)
