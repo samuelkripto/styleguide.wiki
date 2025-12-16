@@ -52,13 +52,14 @@ Use these for future intent, past history, or recommendations.
 | **`was`** | Previous historical state. | `wasCreated`, `wasSeen` |
 | **`needs`** | Requirement for a future state. | `needsRefresh`, `needsMigration` |
 
-### D. Content (`contains`, `matches`)
+### D. Content (`contains`, `includes`, `matches`)
 
 Use these for collections or string validation.
 
 | Prefix | Usage | Example |
 | :--- | :--- | :--- |
 | **`contains`** | Membership in a collection. | `containsItem`, `containsSpecialChar` |
+| **`includes`** | Membership in a collection. | `includesTax` |
 | **`matches`** | Regex or pattern conformance. | `matchesFilter`, `matchesRegex` |
 
 ## 3. Anti-Patterns (What to Avoid)
