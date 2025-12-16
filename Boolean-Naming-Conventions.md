@@ -80,6 +80,12 @@ Do not put the type in the name. We know it's a boolean; tell us what it means.
 * **Bad:** `loginFlag`, `validStatus`, `checkBit`
 * **Good:** `isLoggedIn`, `isValid`, `isChecked`
 
+### 🚫 Negatives
+
+Keep logic positive. Standard convention is usually `isEnabled`.
+* **Bad:** `isDisabled`, `disallowsGuest`, `excludesItem`
+* **Good:** `isEnabled`, `allowsGuest`, `includesItem`
+
 ### 🚫 Double Negatives
 
 Logic becomes incredibly hard to parse when you negate a negative variable.
