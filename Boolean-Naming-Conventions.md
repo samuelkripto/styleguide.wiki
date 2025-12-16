@@ -64,6 +64,14 @@ Use these for collections or string validation.
 | **`includes`** | Membership in a collection. | `includesTax` |
 | **`matches`** | Regex or pattern conformance. | `matchesFilter`, `matchesRegex` |
 
+### E. Plurals & Relationships (`are`)
+
+Use this when checking the state of a group or a mutual relationship between multiple items.
+
+| Prefix | Usage | Example |
+| :--- | :--- | :--- |
+| **`are`** | Plural states or mutual links. | `areFriends`, `areEqual`, `areAllReady` |
+
 ## 3. Anti-Patterns (What to Avoid)
 
 ### 🚫 The "Flag" Suffix
