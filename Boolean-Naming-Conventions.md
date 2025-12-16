@@ -39,7 +39,7 @@ Use these to define what the system or user is able to do.
 | **`allows`** | Permission or policy settings. | `allowsGuestAccess`, `allowsDuplicates` |
 | **`supports`** | Technical/Hardware features. | `supportsBluetooth`, `supportsIPv6` |
 
-### C. Lifecycle & Time (`will`, `did`, `should`)
+### C. Lifecycle & Time (`should`, `will`, `did`, `was`, `needs`)
 
 Use these for future intent, past history, or recommendations.
 
