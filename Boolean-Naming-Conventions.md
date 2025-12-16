@@ -29,7 +29,7 @@ Use these for current properties or ownership.
 | **`has`** | Ownership or containment. | `hasChildren`, `hasErrors`, `hasAccess` |
 | **`exists`** | Existence checks (often DB/File). | `fileExists`, `recordExists` |
 
-### B. Capabilities & Permissions (`can`, `allows`, `supports`)
+### B. Capabilities & Permissions (`can`, `allows`, `supports`, `requires`)
 
 Use these to define what the system or user is able to do.
 
@@ -38,6 +38,7 @@ Use these to define what the system or user is able to do.
 | **`can`** | Ability to perform an action. | `canExecute`, `canEdit` |
 | **`allows`** | Permission or policy settings. | `allowsGuestAccess`, `allowsDuplicates` |
 | **`supports`** | Technical/Hardware features. | `supportsBluetooth`, `supportsIPv6` |
+| **`requires`** | A hard dependency. | `requiresAuth`, `requiresRestart` |
 
 ### C. Lifecycle & Time (`should`, `will`, `did`, `was`, `needs`)
 
