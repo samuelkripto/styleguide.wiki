@@ -302,6 +302,8 @@ For boolean variables, use the prefix `is`, `has`, or `can`:
 - `hasAccess`
 - `canEdit`
 
+See also: [[Boolean Naming Conventions]].
+
 ### DateTime
 
 For DateTime variables, use the postfix `At`:
