@@ -103,6 +103,12 @@ A noun by itself usually implies an object (String, Class, Dictionary), not a bo
 * **Acceptable:** `doesFileExist` (Valid, answers Yes/No), `doesSupportHdr`
 * **Better:** `fileExists`, `hasFile`, `supportsHdr`
 
+### 🚫 Commands
+
+The word `do` is almost always a command.
+* **Bad:** `doLog`, `doUpdate` (looks like a function name: `function doUpdate() { ... }`)
+* **Good:** `shouldLog`, `isLoggingEnabled`, `isUpdated`
+
 ## 4. Language-Specific Reference Table
 
 Conventions vary slightly by language ecosystem. Adhere to the standard of the language you are writing in.
