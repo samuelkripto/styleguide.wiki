@@ -48,6 +48,7 @@ Use these for future intent, past history, or recommendations.
 | **`should`** | Recommendation/necessity (often UI). | `shouldRender`, `shouldRetry` |
 | **`will`** | Definitive future outcome. | `willOverwrite`, `willBlock` |
 | **`did`** | Completed action (history). | `didFinish`, `didTimeout` |
+| **`was`** | Previous historical state. | `wasCreated`, `wasSeen` |
 | **`needs`** | Requirement for a future state. | `needsRefresh`, `needsMigration` |
 
 ### D. Content (`contains`, `matches`)
