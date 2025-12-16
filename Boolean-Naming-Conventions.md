@@ -1,5 +1,3 @@
-# Boolean Naming Conventions
-
 **Tags:** `#coding-standards` `#clean-code` `#best-practices`
 
 **Summary:** This guide establishes the standard for writing clear, readable boolean variables across our codebase.
