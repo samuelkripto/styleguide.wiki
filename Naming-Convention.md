@@ -292,7 +292,7 @@ This section outlines specific naming conventions for SwiftUI components to main
 
 - Generally follows the official [Kotlin](https://kotlinlang.org/docs/coding-conventions.html)
   coding conventions, but with minor revisions (e.g. [two spaces instead of four spaces](https://github.com/samuelkripto/styleguide/wiki/Code-Convention#indentation)).
-- Our Kotlin coding convention rules (and revisions) are defined in [`detekt-config.yml`](https://github.com/samuelkripto/styleguide/blob/main/detekt-config.yml).
+- Our Kotlin coding convention rules (and revisions) are defined in [`detekt-config.yaml`](https://github.com/samuelkripto/styleguide/blob/main/detekt-config.yaml).
 
 ### Boolean
 
