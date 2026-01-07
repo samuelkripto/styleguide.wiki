@@ -10,8 +10,8 @@
 
 When placed inside a conditional statement (`if`), the code should read like a natural English sentence.
 
-* ✅ **Good:** `if (isOpen)` -> Reads as: "If it is open..."
-* ❌ **Bad:** `if (open)` -> Reads as: "If open..." (Ambiguous: Is this a command? A state?)
+- ✅ **Good:** `if (isOpen)` -> Reads as: "If it is open..."
+- ❌ **Bad:** `if (open)` -> Reads as: "If open..." (Ambiguous: Is this a command? A state?)
 
 ## 2. Choosing the Right Prefix
 
@@ -77,37 +77,42 @@ Use this when checking the state of a group or a mutual relationship between mul
 ### 🚫 The "Flag" Suffix
 
 Do not put the type in the name. We know it's a boolean; tell us what it means.
-* **Bad:** `loginFlag`, `validStatus`, `checkBit`
-* **Good:** `isLoggedIn`, `isValid`, `isChecked`
+
+- **Bad:** `loginFlag`, `validStatus`, `checkBit`
+- **Good:** `isLoggedIn`, `isValid`, `isChecked`
 
 ### 🚫 Negatives
 
 Keep logic positive. Standard convention is usually `isEnabled`.
-* **Bad:** `isDisabled`, `disallowsGuest`, `excludesItem`
-* **Good:** `isEnabled`, `allowsGuest`, `includesItem`
+
+- **Bad:** `isDisabled`, `disallowsGuest`, `excludesItem`
+- **Good:** `isEnabled`, `allowsGuest`, `includesItem`
 
 ### 🚫 Double Negatives
 
 Logic becomes incredibly hard to parse when you negate a negative variable.
-* **Bad:** `isNotEnabled` (Checking `!isNotEnabled` is painful).
-* **Good:** `isEnabled`
+
+- **Bad:** `isNotEnabled` (Checking `!isNotEnabled` is painful).
+- **Good:** `isEnabled`
 
 ### 🚫 Ambiguous Nouns
 
 A noun by itself usually implies an object (String, Class, Dictionary), not a boolean.
-* **Bad:** `user`, `answer`, `file`
-* **Good:** `isUser`, `hasAnswer`, `fileExists`
+
+- **Bad:** `user`, `answer`, `file`
+- **Good:** `isUser`, `hasAnswer`, `fileExists`
 
 ### 🚫 Third-person Singular Question Form
 
-* **Acceptable:** `doesFileExist` (Valid, answers Yes/No), `doesSupportHdr`
-* **Better:** `fileExists`, `hasFile`, `supportsHdr`
+- **Acceptable:** `doesFileExist` (Valid, answers Yes/No), `doesSupportHdr`
+- **Better:** `fileExists`, `hasFile`, `supportsHdr`
 
 ### 🚫 Commands
 
 The word `do` is almost always a command.
-* **Bad:** `doLog`, `doUpdate` (looks like a function name: `function doUpdate() { ... }`)
-* **Good:** `shouldLog`, `isLoggingEnabled`, `isUpdated`
+
+- **Bad:** `doLog`, `doUpdate` (looks like a function name: `function doUpdate() { ... }`)
+- **Good:** `shouldLog`, `isLoggingEnabled`, `isUpdated`
 
 ## 4. Language-Specific Reference Table
 
