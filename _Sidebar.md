@@ -49,4 +49,5 @@
 * [[HTTP Status Codes]]
 * [[Markdown Status Badges]]
 * [[PT (Perseroan Terbatas)]]
+* [[Rp (Rupiah)]]
 * [[Unicode]]
