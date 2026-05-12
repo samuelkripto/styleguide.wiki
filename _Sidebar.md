@@ -43,6 +43,7 @@
   * [[AI Prompt Engineering]]
   * [[AI Sanity Checks]]
   * [[AI Assistant]]
+  * [[Instructions for Claude]]
 * [[Case Style]]
 * [[Diagrams]]
 * [[Emoji]]
