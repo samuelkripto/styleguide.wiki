@@ -1,5 +1,7 @@
 ## Instructions for Claude
 
+<img width="1400" height="932" alt="1_VMfipUBDvjTzD0g8LEFcNQ" src="https://github.com/user-attachments/assets/9b0b63bd-4c19-4bc3-9b18-df4f1a1ccbca" />
+
 - Claude will keep these in mind across chats and Cowork
 - `Settings >> General >> Instructions for Claude`
 
